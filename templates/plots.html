@@ -2,7 +2,7 @@
 
 <head>
     {% block title %}
-    <title>{{ callsign }} Charts and stats of this DXcluster node</title>
+    <title>{{ mycallsign }} Charts and stats of this DXcluster node</title>
     {% endblock %}
     {% block head %}
     {{ super() }}
@@ -10,7 +10,7 @@
 </head>
 
 {% block titles %}
-<h1 class="display-4 text-white">Plots & Statistics {{ callsign }}</h1>
+<h1 class="display-4 text-white">Plots & Statistics {{ mycallsign }}</h1>
 <p class="lead text-light">Some statistics about this node</p>
 {% endblock %}
 
