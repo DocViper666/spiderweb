@@ -2,14 +2,14 @@
 
 <head>
 	{% block title %}
-	<title>DX Cluster / DX Spot for Hamradio</title>
+	<title>{{ callsign }} DX Cluster for Hamradio</title>
 	{% endblock %}
 	{% block head %}
 	{{ super() }}
 	{% endblock %}				
 </head>
 {% block titles %}
-<h1 class="display-4 text-white">WEB DX Cluster</h1>
+<h1 class="display-4 text-white">{{ callsign }} DX Cluster</h1>
 <p class="lead text-light">Spots list</p>
 {% endblock %}
 {% block filters %}
